@@ -1,0 +1,8 @@
+git config --global user.name "sm"
+git config --global user.email "contact.smtanvir@gmail.com"
+git init
+git add -A
+git commit -m "Commited by SM"
+git branch -M main
+git remote add origin https://github.com/seddike-tanvir/DigiMed-SmartHospitalManagementSystem.git
+git push -u origin main
