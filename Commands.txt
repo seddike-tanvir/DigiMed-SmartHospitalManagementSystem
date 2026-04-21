@@ -6,3 +6,10 @@ git commit -m "Commited by SM"
 git branch -M main
 git remote add origin https://github.com/seddike-tanvir/DigiMed-SmartHospitalManagementSystem.git
 git push -u origin main
+
+
+
+
+git add -A
+git commit -m "Commited by SM"
+git push -u origin main

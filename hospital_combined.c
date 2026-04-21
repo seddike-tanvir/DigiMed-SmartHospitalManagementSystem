@@ -53,10 +53,16 @@ void login(){
         exit(0);
     }
 
-    printf("Username: ");
+
+    printf("\n =============================================================");
+    printf("\n    Welcome to DigiMed - Smart Hospital Management System");
+    printf("\n =============================================================\n");
+    printf("\n Login to DigiMed\n");
+    
+    printf("    Username: ");
     scanf("%s",user);
 
-    printf("Password: ");
+    printf("    Password: ");
     scanf("%s",pass);
 
     while(fscanf(fp,"%s %s",fuser,fpass) == 2){
@@ -67,9 +73,15 @@ void login(){
     }
 
     if(found){
-        printf("Login Success!\n");
+        printf("\n");
+        printf("\n =============================================================\n");
+        printf("             DigiMed - Welcome %-40s \n", user);
+        printf("                                                             \n");
+        printf("                     Login Successful!                      ");
+        printf("\n =============================================================\n");
+        printf("\n");
     } else {
-        printf("Wrong Login!\n");
+        printf("\n----- Wrong Login! Access Denied -----\n\n");
         exit(0);
     }
 
@@ -361,8 +373,11 @@ int main(){
     int ch;
 
     while(1){
-        printf("\n--- MENU ---\n");
-        printf("1.Add Patient\n2.Search Patient\n3.Show All Patients\n4.Bed Status\n5.Lab Test\n6.Show Report\n7.Billing\n8.Queue System\n9.Sort Patients\n10.Add Medicine\n11.Logout\n");
+        printf("\n=============================================================");
+        printf("\nDigiMed - Select MENU\n");
+        printf("1.Add Patient\n2.Search Patient\n3.Show All Patients\n4.Bed Status\n5.Lab Test\n6.Show Report\n7.Billing\n8.Queue System\n9.Sort Patients\n10.Add Medicine\n11.Logout");
+        printf("\n=============================================================\n");
+
 
         printf("\nEnter choice: ");
         if(scanf("%d",&ch) != 1){
